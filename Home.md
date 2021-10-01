@@ -8,10 +8,10 @@ Some things that will be investigated (and these will be made into links to the 
 * The derivation of the Schrodinger equation, and its physical meaning
 * The meaning of a quantum state
 * Operators, observables and quadratures
- * Some common operators
+  * Some common operators
 * Coherent states
- * The simulation of coherent states in Strawberry Fields (along with pitfalls and bugs)
+  * The simulation of coherent states in Strawberry Fields (along with pitfalls and bugs)
 * Thermal states
- * The simulation of thermal states in Strawberry Fields (along with pitfalls and bugs)
+  * The simulation of thermal states in Strawberry Fields (along with pitfalls and bugs)
 
 For now, this should be plenty to work on. More items above will be added as needed.
